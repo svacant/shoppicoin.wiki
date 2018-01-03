@@ -982,7 +982,7 @@ Input:
 |-
 | align="center" | fee
 | align="center" | Yes
-| Transaction fee. Minimal fee in ShoppiCoin network is .0001 KRB. This parameter should be specified in minimal available KRB units. For example, if your fee is .01 KRB, you should pass it as 10000000000
+| Transaction fee. Minimal fee in ShoppiCoin network is .0001 SHP. This parameter should be specified in minimal available SHP units. For example, if your fee is .01 SHP, you should pass it as 10000000000
 | align="center" | uint64
 | align="center" | 1000000
 |- 
